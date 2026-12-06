@@ -3,26 +3,39 @@
   "profile": {
     "name": "Lokesh Wagh",
     "role": "Full Stack Developer",
-    "alsoKnownFor": ["MERN stack developer", "React and React Native developer", "Backend developer", "Software Developer Engineer"],
+    "alsoKnownFor": [
+      "MERN stack developer",
+      "React and React Native developer",
+      "Backend developer",
+      "Software Developer Engineer"
+    ],
     "summary": "Lokesh Wagh is a Full Stack Developer from Amravati, Maharashtra, India. He builds scalable ERP platforms, SaaS-style business systems and AI-powered web and mobile applications with clean UI and robust architecture. He focuses on clean code, seamless performance and impactful solutions.",
     "location": "Amravati, Maharashtra, India",
     "worksIn": "Nagpur, Maharashtra, India",
     "experienceYears": "About 1.5 years",
     "availability": "Open to new opportunities (shown as 'Available for Opportunities' on the portfolio).",
     "lookingFor": "A challenging role where he can contribute to new technology and build impactful products.",
-    "strengths": ["Clean, maintainable code", "System design and reliable architecture", "Product thinking and user-first solutions", "Problem solving", "Communication"]
+    "strengths": [
+      "Clean, maintainable code",
+      "System design and reliable architecture",
+      "Product thinking and user-first solutions",
+      "Problem solving",
+      "Communication"
+    ]
   },
   "contact": {
     "email": "lokeshwagh675@gmail.com",
     "phone": "+91 72496 59025",
     "location": "Amravati, Maharashtra, India",
     "contactForm": "The contact form in the Contact section sends a message straight to his inbox.",
-    "bestWay": "Email or the contact form on the website; LinkedIn also works."
+    "bestWay": "Email or the contact form on the website; LinkedIn also works.",
+    "whatsapp": "+91 74482 58096 (WhatsApp)"
   },
   "socials": {
     "github": "https://github.com/Lokeshwagh",
     "linkedin": "https://www.linkedin.com/in/lokesh-wagh-bab067228/",
-    "instagram": "https://www.instagram.com/lokeshwagh34/"
+    "instagram": "https://www.instagram.com/lokeshwagh34/",
+    "whatsapp": "https://wa.me/917448258096"
   },
   "resume": "The resume can be downloaded with the 'Download CV' button on the home page or the 'Resume' button in the About section.",
   "experience": [
@@ -53,12 +66,51 @@
     }
   ],
   "skills": {
-    "languages": ["JavaScript", "TypeScript", "Java", "SQL"],
-    "frontendAndMobile": ["React.js", "React Native", "Expo", "HTML5", "CSS3", "Tailwind CSS", "Bootstrap"],
-    "backendAndDatabases": ["Node.js", "Express.js", "RESTful APIs", "Sequelize ORM", "PostgreSQL", "MySQL", "MongoDB", "Firebase"],
-    "toolsAndDeployment": ["Git", "GitHub", "Postman", "pgAdmin", "VS Code", "Vercel", "Netlify"],
-    "coreConcepts": ["OOP", "DBMS", "MVC", "JWT authentication", "RBAC (role-based access control)"],
-    "professional": ["Communication", "Problem solving"]
+    "languages": [
+      "JavaScript",
+      "TypeScript",
+      "Java",
+      "SQL"
+    ],
+    "frontendAndMobile": [
+      "React.js",
+      "React Native",
+      "Expo",
+      "HTML5",
+      "CSS3",
+      "Tailwind CSS",
+      "Bootstrap"
+    ],
+    "backendAndDatabases": [
+      "Node.js",
+      "Express.js",
+      "RESTful APIs",
+      "Sequelize ORM",
+      "PostgreSQL",
+      "MySQL",
+      "MongoDB",
+      "Firebase"
+    ],
+    "toolsAndDeployment": [
+      "Git",
+      "GitHub",
+      "Postman",
+      "pgAdmin",
+      "VS Code",
+      "Vercel",
+      "Netlify"
+    ],
+    "coreConcepts": [
+      "OOP",
+      "DBMS",
+      "MVC",
+      "JWT authentication",
+      "RBAC (role-based access control)"
+    ],
+    "professional": [
+      "Communication",
+      "Problem solving"
+    ]
   },
   "projects": [
     {
@@ -70,21 +122,39 @@
         "Procurement and finance: RFQ management, vendor quotations, supplier selection, purchase orders, credit notes, debit notes and customer ledgers.",
         "Secure file upload handling with structured cloud and local storage for business documents, plus role-based API access control."
       ],
-      "tech": ["React.js", "Tailwind CSS", "Node.js", "Express.js", "PostgreSQL", "Sequelize"],
+      "tech": [
+        "React.js",
+        "Tailwind CSS",
+        "Node.js",
+        "Express.js",
+        "PostgreSQL",
+        "Sequelize"
+      ],
       "links": {}
     },
     {
       "name": "Talent-Bridge",
       "type": "AI-integrated placement platform",
       "description": "Placement portal that helps job seekers prepare and apply, with job search, resume building, resume analysis and mock interview preparation. AI-based resume evaluation gives personalised feedback. It was published as a research paper in IJIRT.",
-      "tech": ["React.js", "Node.js", "Express.js", "SQL"],
-      "links": { "source": "https://github.com/LokeshWagh/TalentBridge" }
+      "tech": [
+        "React.js",
+        "Node.js",
+        "Express.js",
+        "SQL"
+      ],
+      "links": {
+        "source": "https://github.com/LokeshWagh/TalentBridge"
+      }
     },
     {
       "name": "Livestock Cattle Hub",
       "type": "Cattle trading marketplace",
       "description": "Platform where farmers and buyers list, find and trade cattle, with a livestock blog. Firebase manages listings and user data.",
-      "tech": ["React.js", "Firebase", "Bootstrap"],
+      "tech": [
+        "React.js",
+        "Firebase",
+        "Bootstrap"
+      ],
       "links": {
         "source": "https://github.com/Lokeshwagh/LiveStock-Cattlehub",
         "live": "https://live-stock-r9vn-jg8rmowc2-team-ezic0dess-projects.vercel.app/"
@@ -95,21 +165,27 @@
       "type": "Learning management system",
       "description": "Modular platform with course management, authenticated access and structured content delivery.",
       "tech": [],
-      "links": { "source": "https://github.com/Lokeshwagh/E_Learning-Management-System" }
+      "links": {
+        "source": "https://github.com/Lokeshwagh/E_Learning-Management-System"
+      }
     },
     {
       "name": "GitHub Profile Reviewer",
       "type": "AI tool",
       "description": "AI tool that reviews GitHub profiles and gives actionable feedback to students and hiring teams.",
       "tech": [],
-      "links": { "live": "https://githubprofilereviewer.vercel.app/" }
+      "links": {
+        "live": "https://githubprofilereviewer.vercel.app/"
+      }
     },
     {
       "name": "History of India Quiz",
       "type": "Quiz web app",
       "description": "Online quiz on the history of India with a 40-second time limit per question.",
       "tech": [],
-      "links": { "live": "https://quizonhistoryofindia.netlify.app/" }
+      "links": {
+        "live": "https://quizonhistoryofindia.netlify.app/"
+      }
     }
   ],
   "education": [
@@ -169,99 +245,294 @@
   "faq": [
     {
       "id": "who",
-      "keywords": ["who is lokesh", "who is he", "who is this", "introduce", "bio", "summary", "kaun hai"],
+      "keywords": [
+        "who is lokesh",
+        "who is he",
+        "who is this",
+        "introduce",
+        "bio",
+        "summary",
+        "kaun hai"
+      ],
       "a": "Lokesh Wagh is a **Full Stack Developer** from Amravati, Maharashtra, India. He builds scalable ERP platforms, business systems and AI-powered web and mobile apps with clean UI and robust architecture. He currently works at **VarnueAI** in Nagpur.",
-      "nav": ["about"]
+      "nav": [
+        "about"
+      ]
     },
     {
       "id": "skills",
-      "keywords": ["skill", "tech stack", "technolog", "stack", "expertise", "know", "language", "framework", "tools", "react", "node", "database"],
+      "keywords": [
+        "skill",
+        "tech stack",
+        "technolog",
+        "stack",
+        "expertise",
+        "know",
+        "language",
+        "framework",
+        "tools",
+        "react",
+        "node",
+        "database"
+      ],
       "a": "**Languages:** JavaScript, TypeScript, Java, SQL\n**Frontend & mobile:** React.js, React Native, Expo, HTML5, CSS3, Tailwind CSS, Bootstrap\n**Backend & databases:** Node.js, Express.js, REST APIs, Sequelize, PostgreSQL, MySQL, MongoDB, Firebase\n**Tools:** Git, GitHub, Postman, pgAdmin, VS Code, Vercel, Netlify\n**Concepts:** OOP, DBMS, MVC, JWT, RBAC",
-      "nav": ["skills"]
+      "nav": [
+        "skills"
+      ]
     },
     {
       "id": "projects",
-      "keywords": ["project", "portfolio", "built", "work sample", "assetsphere", "talent", "livestock", "cattle", "quiz", "reviewer", "e-learning", "elearning"],
+      "keywords": [
+        "project",
+        "portfolio",
+        "built",
+        "work sample",
+        "assetsphere",
+        "talent",
+        "livestock",
+        "cattle",
+        "quiz",
+        "reviewer",
+        "e-learning",
+        "elearning"
+      ],
       "a": "Here are Lokesh's projects:\n- **AssetSphere** - enterprise sales, procurement, CRM and finance platform\n- **Talent-Bridge** - AI-integrated placement portal (published in IJIRT)\n- **Livestock Cattle Hub** - cattle trading marketplace\n- **E-Learning Platform** - course management system\n- **GitHub Profile Reviewer** - AI profile feedback tool\n- **History of India Quiz** - timed quiz app",
-      "nav": ["portfolio"]
+      "nav": [
+        "portfolio"
+      ]
     },
     {
       "id": "experience",
-      "keywords": ["experience", "work", "job", "company", "employer", "career", "varnue", "hashedbit", "hashed", "working", "years"],
+      "keywords": [
+        "experience",
+        "work",
+        "job",
+        "company",
+        "employer",
+        "career",
+        "varnue",
+        "hashedbit",
+        "hashed",
+        "working",
+        "years"
+      ],
       "a": "Lokesh has about **1.5 years** of professional experience:\n- **Full Stack Developer** at VarnueAI Business Solutions, Nagpur (Dec 2025 - present): 10+ enterprise modules across ERP, Sales and Asset Management, 5+ business workflows, JWT and RBAC security, plus web and mobile apps.\n- **Software Developer** at HashedBit Innovation, Gurugram (May - Nov 2025): service management apps with React, TypeScript, Node.js and MySQL.",
-      "nav": ["experience"]
+      "nav": [
+        "experience"
+      ]
     },
     {
       "id": "education",
-      "keywords": ["education", "study", "studied", "degree", "college", "university", "graduat", "qualification", "marks", "percentage", "cgpa", "school", "sipna"],
+      "keywords": [
+        "education",
+        "study",
+        "studied",
+        "degree",
+        "college",
+        "university",
+        "graduat",
+        "qualification",
+        "marks",
+        "percentage",
+        "cgpa",
+        "school",
+        "sipna"
+      ],
       "a": "**B.E. in Computer Science and Engineering** - Sipna College of Engineering and Technology, Amravati (2021-2025), 73%.\n**HSC (PCMB)** - Adarsha Mahavidyalaya, 86%.\n**SSC (10th)** - S.F.L. High School, Dhamangaon Railway, 78%.",
-      "nav": ["education"]
+      "nav": [
+        "education"
+      ]
     },
     {
       "id": "hire",
-      "keywords": ["hire", "available", "availability", "opportunit", "recruit", "open to", "job offer", "freelance", "join"],
+      "keywords": [
+        "hire",
+        "available",
+        "availability",
+        "opportunit",
+        "recruit",
+        "open to",
+        "job offer",
+        "freelance",
+        "join"
+      ],
       "a": "Yes, Lokesh is **open to new opportunities**. He is looking for a challenging role where he can contribute to new technology. Reach him at **lokeshwagh675@gmail.com** or use the contact form.",
-      "nav": ["contact"]
+      "nav": [
+        "contact"
+      ]
     },
     {
       "id": "contact",
-      "keywords": ["contact", "email", "mail", "phone", "number", "call", "reach", "message", "address", "whatsapp"],
-      "a": "You can contact Lokesh at:\n- Email: **lokeshwagh675@gmail.com**\n- Phone: **+91 72496 59025**\n- Location: Amravati, Maharashtra, India\nOr send a message with the contact form - it goes straight to his inbox.",
-      "nav": ["contact"]
+      "keywords": [
+        "contact",
+        "email",
+        "mail",
+        "phone",
+        "number",
+        "call",
+        "reach",
+        "message",
+        "address",
+        "whatsapp",
+        "whatsapp"
+      ],
+      "a": "You can contact Lokesh at:\n- Email: **lokeshwagh675@gmail.com**\n- Phone: **+91 72496 59025**\n- WhatsApp: **+91 74482 58096**\n- Location: Amravati, Maharashtra, India\nOr send a message with the contact form - it goes straight to his inbox.",
+      "nav": [
+        "contact"
+      ]
     },
     {
       "id": "social",
-      "keywords": ["github", "linkedin", "instagram", "social", "profile link", "follow", "connect"],
-      "a": "Find Lokesh online:\n- GitHub: https://github.com/Lokeshwagh\n- LinkedIn: https://www.linkedin.com/in/lokesh-wagh-bab067228/\n- Instagram: https://www.instagram.com/lokeshwagh34/",
-      "nav": ["contact"]
+      "keywords": [
+        "github",
+        "linkedin",
+        "instagram",
+        "social",
+        "profile link",
+        "follow",
+        "connect",
+        "whatsapp",
+        "wa.me",
+        "chat on whatsapp"
+      ],
+      "a": "Find Lokesh online:\n- GitHub: https://github.com/Lokeshwagh\n- LinkedIn: https://www.linkedin.com/in/lokesh-wagh-bab067228/\n- Instagram: https://www.instagram.com/lokeshwagh34/\n- WhatsApp: https://wa.me/917448258096",
+      "nav": [
+        "contact"
+      ]
     },
     {
       "id": "resume",
-      "keywords": ["resume", "cv", "download", "curriculum"],
+      "keywords": [
+        "resume",
+        "cv",
+        "download",
+        "curriculum"
+      ],
       "a": "You can download Lokesh's resume with the **Download CV** button on the home page, or the **Resume** button in the About section.",
-      "nav": ["about"]
+      "nav": [
+        "about"
+      ]
     },
     {
       "id": "location",
-      "keywords": ["where", "location", "based", "city", "lives", "amravati", "nagpur", "india"],
+      "keywords": [
+        "where",
+        "location",
+        "based",
+        "city",
+        "lives",
+        "amravati",
+        "nagpur",
+        "india"
+      ],
       "a": "Lokesh is from **Amravati, Maharashtra, India**, and works in **Nagpur**.",
-      "nav": ["contact"]
+      "nav": [
+        "contact"
+      ]
     },
     {
       "id": "mobile",
-      "keywords": ["mobile", "android", "ios", "app development", "react native", "expo"],
+      "keywords": [
+        "mobile",
+        "android",
+        "ios",
+        "app development",
+        "react native",
+        "expo"
+      ],
       "a": "Yes - Lokesh develops mobile and web apps using **React.js, React Native, Expo and Node.js**.",
-      "nav": ["skills"]
+      "nav": [
+        "skills"
+      ]
     },
     {
       "id": "security",
-      "keywords": ["security", "jwt", "rbac", "authentication", "auth", "secure", "role based"],
+      "keywords": [
+        "security",
+        "jwt",
+        "rbac",
+        "authentication",
+        "auth",
+        "secure",
+        "role based"
+      ],
       "a": "Lokesh builds secure apps with **JWT authentication, role-based access control (RBAC)** and secure API access, backed by structured relational schemas in PostgreSQL and MySQL.",
-      "nav": ["skills"]
+      "nav": [
+        "skills"
+      ]
     },
     {
       "id": "ai",
-      "keywords": ["ai", "artificial", "machine", "gemini", "resume analysis", "mock interview", "llm"],
+      "keywords": [
+        "ai",
+        "artificial",
+        "machine",
+        "gemini",
+        "resume analysis",
+        "mock interview",
+        "llm"
+      ],
       "a": "Lokesh has built AI-integrated products: **Talent-Bridge** (resume analysis, personalised feedback, mock interview preparation) and **GitHub Profile Reviewer** (AI feedback on GitHub profiles).",
-      "nav": ["portfolio"]
+      "nav": [
+        "portfolio"
+      ]
     },
     {
       "id": "research",
-      "keywords": ["research", "paper", "publication", "published", "ijirt", "hashnode", "article", "blog", "certificate", "certification", "pw skills", "vidyotan", "competition", "award"],
+      "keywords": [
+        "research",
+        "paper",
+        "publication",
+        "published",
+        "ijirt",
+        "hashnode",
+        "article",
+        "blog",
+        "certificate",
+        "certification",
+        "pw skills",
+        "vidyotan",
+        "competition",
+        "award"
+      ],
       "a": "- Research paper **\"Talent-Bridge: AI-Integrated Placement Portal\"** published in IJIRT\n- Technical article **\"AI Revolution 2025\"** on Hashnode\n- **Full Stack Web Development 1.0** - PW Skills\n- **Circuit Fixer Competition Coordinator** - Vidyotan national-level tech fest\n- Runner-up in a web design competition",
-      "nav": ["education"]
+      "nav": [
+        "education"
+      ]
     },
     {
       "id": "erp",
-      "keywords": ["erp", "sales", "procurement", "crm", "invoice", "invoicing", "asset", "saas", "enterprise"],
+      "keywords": [
+        "erp",
+        "sales",
+        "procurement",
+        "crm",
+        "invoice",
+        "invoicing",
+        "asset",
+        "saas",
+        "enterprise"
+      ],
       "a": "At VarnueAI, Lokesh delivered **10+ enterprise modules** across ERP, Sales Management and Asset Management. His project **AssetSphere** covers leads, proposals, invoicing, payment collection, automated reminders, RFQs, vendor quotations, purchase orders, credit/debit notes and customer ledgers.",
-      "nav": ["portfolio"]
+      "nav": [
+        "portfolio"
+      ]
     },
     {
       "id": "strengths",
-      "keywords": ["strength", "best at", "good at", "why hire", "why should", "special", "unique"],
+      "keywords": [
+        "strength",
+        "best at",
+        "good at",
+        "why hire",
+        "why should",
+        "special",
+        "unique"
+      ],
       "a": "Lokesh's strengths are **clean maintainable code, reliable system design, product thinking and problem solving**, backed by real production work on ERP and business systems.",
-      "nav": ["about"]
+      "nav": [
+        "about"
+      ]
     }
   ]
 }
