@@ -1,0 +1,60 @@
+# Lokesh Wagh: full profile
+
+Lokesh Wagh is a Full Stack Developer from Amravati, Maharashtra, India, working in Nagpur. Website: https://lokeshwaghportfolio.netlify.app/
+Contact: lokeshwagh675@gmail.com | GitHub: https://github.com/Lokeshwagh | LinkedIn: https://www.linkedin.com/in/lokesh-wagh-bab067228/ | Instagram: https://www.instagram.com/lokeshwagh34/
+
+## Experience
+### Full Stack Developer, VarnueAI Business Solutions Pvt. Ltd., Nagpur (Dec 2025 to present)
+- Delivered 10+ enterprise business modules across ERP, Sales Management and Asset Management systems using React.js, Node.js, Express.js and PostgreSQL.
+- Streamlined 5+ business workflows (procurement, asset allocation, invoicing, payment collection, automated reminders) through RESTful APIs and database integration.
+- Implemented JWT authentication, role-based access control (RBAC) and secure API access.
+- Built web and mobile applications with React.js, React Native, Expo and Node.js.
+- Built reusable, responsive frontend components and UI workflows focused on usability and performance.
+
+### Software Developer, HashedBit Innovation Pvt. Ltd., Gurugram (May 2025 to Nov 2025)
+- Built full-stack service management applications with React.js, TypeScript, Node.js, Express.js and MySQL.
+- Implemented 5 core business workflows: service booking, provider management, appointment scheduling, cart management and order processing.
+- Developed reusable frontend components, RESTful APIs and structured relational database schemas.
+- Contributed to backend optimisation, REST API development and SQL-based database management.
+
+## Technical skills
+- Languages: JavaScript, TypeScript, Java, SQL
+- Frontend and mobile: React.js, React Native, Expo, HTML5, CSS3, Tailwind CSS, Bootstrap
+- Backend and databases: Node.js, Express.js, RESTful APIs, Sequelize ORM, PostgreSQL, MySQL, MongoDB, Firebase
+- Tools and deployment: Git, GitHub, Postman, pgAdmin, VS Code, Vercel, Netlify
+- Core concepts: OOP, DBMS, MVC, JWT, RBAC
+
+## Projects
+- AssetSphere: Enterprise business management platform covering the sales lifecycle, procurement, CRM and financial operations. Tech: React.js, Tailwind CSS, Node.js, Express.js, PostgreSQL, Sequelize.
+- Talent-Bridge: AI-integrated placement platform with job search, resume building, resume analysis and mock interview preparation. (https://github.com/LokeshWagh/TalentBridge) Tech: React.js, Node.js, Express.js, SQL, AI.
+- Livestock Cattle Hub: Cattle trading marketplace where farmers and buyers list, find and trade cattle, with a livestock blog. (https://live-stock-r9vn-jg8rmowc2-team-ezic0dess-projects.vercel.app/) Tech: React.js, Firebase, Bootstrap.
+- E-Learning Platform: Modular learning management system with course management, authenticated access and structured content delivery. (https://github.com/Lokeshwagh/E_Learning-Management-System)
+- GitHub Profile Reviewer: AI tool that reviews GitHub profiles and gives actionable feedback to students and hiring teams. (https://githubprofilereviewer.vercel.app/) Tech: AI.
+- History of India Quiz: Timed online quiz on the history of India with a 40-second limit per question. (https://quizonhistoryofindia.netlify.app/)
+
+## Education
+- B.E. in Computer Science and Engineering, Sipna College of Engineering and Technology, Amravati (June 2021 to June 2025), 73%
+- HSC (PCMB), Adarsha Mahavidyalaya (2020 to 2021), 86%
+- SSC (10th), S.F.L. High School, Dhamangaon Railway (2018 to 2019), 78%
+
+## Publications and certifications
+- Talent-Bridge: AI-Integrated Placement Portal, research paper published in IJIRT
+- AI Revolution 2025, technical article published on Hashnode
+- Full Stack Web Development 1.0, PW Skills
+- Circuit Fixer Competition Coordinator, Vidyotan (national-level technical fest)
+
+## FAQ
+### What can Lokesh Wagh build for me or my company?
+He builds full stack web applications, ERP and business management systems, REST APIs, mobile apps with React Native and Expo, and AI-integrated features such as resume analysis. Typical modules include the sales lifecycle (leads, proposals, invoicing, payment collection and automated reminders), procurement (RFQs, vendor quotations, purchase orders), asset management and secure role-based access.
+
+### Does Lokesh Wagh develop mobile apps?
+Yes. He develops cross-platform mobile and web applications using React.js, React Native, Expo and Node.js.
+
+### What backend and security practices does Lokesh Wagh follow?
+He builds RESTful APIs with Node.js and Express.js, designs structured relational schemas in PostgreSQL and MySQL (with Sequelize ORM), and secures applications with JWT authentication, role-based access control (RBAC) and secure API access.
+
+### Where is Lokesh Wagh based?
+Lokesh Wagh is from Amravati, Maharashtra, India, and works in Nagpur, Maharashtra.
+
+### Where can I see Lokesh Wagh's code and profiles?
+His code is on GitHub at github.com/Lokeshwagh, his professional profile is on LinkedIn (lokesh-wagh-bab067228), and he is on Instagram as @lokeshwagh34. Links are on this website.

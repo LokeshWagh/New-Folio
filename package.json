@@ -1,0 +1,9 @@
+{
+  "name": "lokesh-wagh-portfolio",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Lokesh Wagh portfolio with an AI assistant",
+  "scripts": {
+    "dev": "node dev-server.js"
+  }
+}
